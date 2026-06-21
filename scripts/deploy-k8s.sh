@@ -25,10 +25,7 @@ echo "Aguardando Redis ficar pronto..."
 kubectl rollout status deployment/redis -n petcare --timeout=180s
 
 echo "Aguardando Backend ficar pronto..."
-kubectl rollout status deployment/backend -n petcare --timeout=180s || true
-
-echo "Aguardando Worker ficar pronto..."
-kubectl rollout status deployment/worker -n petcare --timeout=180s || true
+kubectl rollout status deployment/petcare-backend -n petcare --timeout=180s || true
 
 echo "Aguardando Frontend ficar pronto..."
 kubectl rollout status deployment/frontend -n petcare --timeout=180s || true

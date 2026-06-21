@@ -14,7 +14,9 @@ spec:
     metadata:
       labels:
         app: petcare-backend
-    spec:
+     spec:
+      nodeSelector:
+        petcare-role: backend
       containers:
         - name: petcare-backend
           image: carlosweegeuni/petcare-backend:latest

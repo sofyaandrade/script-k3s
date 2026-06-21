@@ -14,7 +14,9 @@ spec:
     metadata:
       labels:
         app: redis
-    spec:
+     spec:
+      nodeSelector:
+        petcare-role: database
       containers:
         - name: redis
           image: redis:7-alpine
